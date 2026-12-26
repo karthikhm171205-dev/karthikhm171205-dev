@@ -32,4 +32,4 @@
 | [**InkFlow Blog**](https://github.com/karthikhm171205-dev/blog_platform) | Community blogging platform with Markdown & JWT auth | React, Flask, SQLAlchemy, JWT | [Live](https://blog-platform-psi-seven.vercel.app) |
 | [**AcademTrack**](https://github.com/karthikhm171205-dev/Student-Academic-Tracking-System) | Role-based Student Academic Tracking System | React, TypeScript, Tailwind, Supabase | [Live](https://student-academic-tracking-system.vercel.app) |
 | [**E-Commerce App**](https://github.com/karthikhm171205-dev/ecommerce) | Full-stack store with cart, orders & admin dashboard | React, Node.js, Express, MongoDB | [Live](https://ecommerce-pi-five-67.vercel.app) |
-| [**Task Manager**](https://github.com/karthikhm171205-dev/task-manager) | Task management app with JWT auth & search/filtering | React, Node.js, Express, MongoDB | [Live](https://task-manager-frontend-7qxt.onrender.com) |
+| [**Task Manager**](https://github.com/karthikhm171205-dev/task-manager) | Task management app with JWT auth & search/filtering | React, Node.js, Express, MongoDB | [Live](https://task-manager-xi-seven-72.vercel.app) |
